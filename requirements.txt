@@ -1,0 +1,21 @@
+# Python package requirements for the Imperial BBO Capstone repository.
+# Install from the repository root with:
+#   python -m pip install -r requirements.txt
+#
+# These pins cover the imports used by the acquisition scripts and included
+# notebooks. Python standard-library modules (for example pathlib, argparse,
+# json, and warnings) are included with Python and are not listed here.
+
+# Numerical arrays and calculations
+numpy==2.4.6
+scipy==1.17.1
+
+# Gaussian Process surrogate models
+scikit-learn==1.8.0
+
+# Cumulative data handling and visualisation
+pandas==2.3.3
+matplotlib==3.10.9
+
+# Jupyter kernel support for running notebooks in VS Code
+ipykernel==7.2.0
